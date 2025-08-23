@@ -1,13 +1,9 @@
 # PopCat CLI
 pop pop pop pop pop pop pop pop
 
-<br>
-
 ## Overview
 PopCat CLI is Popcat app for Command-line interface(CLI).  
 This app provide best Popcat experience to CLI users.
-
-<br>
 
 ## Install
 To install PopCat CLI, use installer or binary package.
@@ -27,26 +23,20 @@ On Linux you can use one of the following options to install the app:
  - Debian package: [popcat-1.0.0-linux-x86-64.deb](release/1.0.0/popcat-1.0.0-linux-x86-64.deb), [popcat-1.0.0-linux-arm64.deb](release/1.0.0/popcat-1.0.0-linux-arm64.deb)
  - Compressed executable:  [popcat-1.0.0-executable-linux-x86-64.zip](release/1.0.0/popcat-1.0.0-executable-linux-x86-64.zip), [popcat-1.0.0-executable-linux-arm64.zip](release/1.0.0/popcat-1.0.0-executable-linux-arm64.zip)
  
-<br>
-
 ## Build from Source Code
  To build the application from source code, please install the latest release of GCC.
 
 ### How to:
 1. Download source code
+   
    ```
    git clone https://github.com/miniprime1/popcat-cli
    ```
-2. Change directory to source directory
+2. Build from source code
+
    ```
-   cd popcat-cli
-   ```
-3. Build source code
-   ```
-   gcc main.c -o popcat
-   ```
-   
-<br>
+   cd popcat-cli && gcc main.c -o popcat
+   ```   
 
 ## License
  - `Source Code` [MIT License](license.txt)
