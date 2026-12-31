@@ -3,7 +3,7 @@
 
 #ifdef _WIN32
 
-#include <Windows.h>
+#include <windows.h>
 #define ClearConsole() system("cls");
 #define TimeSleep() Sleep(250);
 
@@ -73,7 +73,7 @@ const char* popcat_closed_mouth =
 	"@@@@@@@@***/*******///////////////////////////,%@@\n"
 	"@@@@@@@@************//////////////////////////,,@@\n";
 
-int main() {
+int main(void) {
 	for (;;) {
 		ClearConsole();
 		printf("%s", popcat_closed_mouth);
